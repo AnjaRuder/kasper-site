@@ -55,6 +55,8 @@
       a.href = item.link;
       a.target = "_blank";
       a.rel = "noopener";
+      // Tæller klik på projektet i GoatCounter
+      a.setAttribute("data-goatcounter-click", "projekt: " + item.titel);
       body.appendChild(a);
     }
     li.appendChild(body);
